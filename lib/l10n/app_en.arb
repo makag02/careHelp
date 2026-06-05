@@ -1,0 +1,95 @@
+{
+  "appTitle": "Healthcare Access",
+  "homeTab": "Home",
+  "adviceTab": "Advice",
+  "savedChecklistsTab": "Saved Checklists",
+  "findCareTab": "Find Care",
+
+  "homeTitle": "Get help finding care",
+  "homeSubtitle": "Prepare for appointments, save checklists, and find nearby healthcare locations.",
+
+  "adviceTitle": "Appointment Help",
+  "adviceSubtitle": "General help for scheduling and preparing for care.",
+
+  "savedChecklistsTitle": "Saved Checklists",
+  "noSavedChecklists": "No saved checklists yet.",
+  "goToAdviceToSave": "Go to Advice to save one.",
+
+  "findCareTitle": "Find Health Care",
+  "useMyLocation": "Use my location",
+  "updateLocation": "Update Location",
+  "nearbyClinics": "Nearby clinics",
+  "loadingLocations": "Loading nearby healthcare locations...",
+  "locationPermissionDenied": "Location permission was denied.",
+
+  "emergencyNotice": "If this is a medical emergency, call 911 or go to the nearest emergency room.",
+
+  "saveChecklist": "Save checklist",
+  "saved": "Saved",
+  "unsaveChecklist": "Remove from saved",
+
+  "website": "Website",
+  "phone": "Phone",
+  "distance": "Distance",
+  "distanceAway": "miles away",
+  "language": "Language",
+  "english": "English",
+  "spanish": "Spanish",
+
+  "askForTranslatorTitle": "Ask for a Translator",
+  "askForTranslatorSummary": "You can ask for language help before or during a healthcare visit.\nAny Healthcare center that recieves federal funds should have translator services available.",
+  "askForTranslatorDescription": "Use this checklist to help request a translator or interpreter for your appointment.",
+  "askForTranslatorItemAskBeforeAppointment": "Ask for an interpreter when scheduling the appointment",
+  "askForTranslatorItemSayPreferredLanguage": "Tell the clinic what language you prefer",
+  "askForTranslatorItemConfirmFreeService": "Ask if interpreter services are free",
+  "askForTranslatorItemAskFrontDesk": "Ask the front desk for an interpreter when you arrive",
+
+  "doctorVisitTitle": "Doctor Visit Checklist",
+  "doctorVisitSummary": "Learn what to bring and prepare before seeing a doctor.",
+
+  "bringId": "Bring your ID",
+  "insuranceCard": "Bring your insurance card",
+  "writeSymptoms": "Write down your symptoms",
+  "medicationList": "Bring your medication list",
+
+  "prepareForAppointmentTitle": "Prepare for an Appointment",
+  "prepareForAppointmentSummary": "Get ready before your visit so you can explain your needs clearly.",
+  "prepareForAppointmentDescription": "Use this checklist before your appointment to organize symptoms, questions, medications, and transportation.",
+  "prepareForAppointmentItemWriteSymptoms": "Write down your symptoms and when they started",
+  "prepareForAppointmentItemWriteQuestions": "Write down questions you want to ask",
+  "prepareForAppointmentItemBringMedications": "Bring a list of medications you take",
+  "prepareForAppointmentItemPlanTransportation": "Plan how you will get to and from the appointment",
+
+  "callClinicTitle": "Call a Clinic",
+  "callClinicSummary": "Prepare what to say before calling a clinic or healthcare office.",
+  "callClinicDescription": "Use this checklist before calling a clinic to ask about appointments, cost, location, and next steps.",
+  "callClinicItemWriteReason": "Write down the reason you are calling",
+  "callClinicItemAskAvailableTimes": "Ask what appointment times are available",
+  "callClinicItemAskCost": "Ask about cost or payment options",
+  "callClinicItemConfirmAddress": "Confirm the clinic address and arrival time",
+
+  "understandInsuranceTitle": "Understand Insurance",
+  "understandInsuranceSummary": "Know what to ask about coverage before scheduling care.",
+  "understandInsuranceDescription": "Use this checklist to ask basic insurance questions before a healthcare visit.",
+  "understandInsuranceItemFindCard": "Find your insurance card or member information",
+  "understandInsuranceItemCallMemberServices": "Call the member services number on your card",
+  "understandInsuranceItemAskInNetwork": "Ask if the clinic is in-network",
+  "understandInsuranceItemAskCopay": "Ask what your copay or visit cost may be",
+
+  "whatToBringTitle": "What to Bring to an Appointment",
+  "whatToBringSummary": "Make sure you have important items before a healthcare visit.",
+  "whatToBringDescription": "Use this checklist to prepare the items you may need for a healthcare appointment.",
+  "whatToBringItemPhotoId": "Photo ID",
+  "whatToBringItemInsuranceCard": "Insurance card or payment information",
+  "whatToBringItemMedicationList": "List of medications and allergies",
+  "whatToBringItemQuestions": "Questions or notes for the provider",
+
+  "urgentCareTitle": "Prepare for Urgent Care",
+  "urgentCareSummary": "Know what to bring and when to seek emergency help.",
+  "urgentCareDescription": "Use this checklist before going to urgent care. If this is a medical emergency, call 911 or go to the nearest emergency room.",
+  "urgentCareItemCheckEmergency": "Check if symptoms may need emergency care",
+  "urgentCareItemBringId": "Bring a photo ID",
+  "urgentCareItemBringInsurance": "Bring your insurance card if you have one",
+  "urgentCareItemWriteSymptoms": "Write down symptoms, injuries, or concerns if possible",
+  "urgentCareItemTransportation": "If in life or death situation call an Ambulance, If not getting a ride through a friend or a rideshare app may be cheaper"
+}

@@ -1,0 +1,96 @@
+{
+  "appTitle": "Acceso a la atención médica",
+  "homeTab": "Inicio",
+  "adviceTab": "Consejos",
+  "savedChecklistsTab": "Listas guardadas",
+  "findCareTab": "Buscar atención",
+
+  "homeTitle": "Obtén ayuda para encontrar atención",
+  "homeSubtitle": "Prepárate para citas, guarda listas y encuentra centros de salud cercanos.",
+
+  "adviceTitle": "Ayuda para citas",
+  "adviceSubtitle": "Ayuda general para programar y prepararte para recibir atención.",
+
+  "savedChecklistsTitle": "Listas guardadas",
+  "noSavedChecklists": "Todavía no hay listas guardadas.",
+  "goToAdviceToSave": "Ve a Consejos para guardar una.",
+
+  "findCareTitle": "Buscar atención médica",
+  "useMyLocation": "Usar mi ubicación",
+  "updateLocation": "Refrescar ubicación",
+  "nearbyClinics": "Clínicas cercanas",
+  "loadingLocations": "Cargando centros de salud cercanos...",
+  "locationPermissionDenied": "Se denegó el permiso de ubicación.",
+
+  "emergencyNotice": "Si esto es una emergencia médica, llama al 911 o ve a la sala de emergencias más cercana.",
+
+  "saveChecklist": "Guardar lista",
+  "saved": "Guardado",
+  "unsaveChecklist": "Quitar de guardadas",
+
+  "website": "Sitio web",
+  "phone": "Teléfono",
+  "distance": "Distancia",
+  "distanceAway": "millas de distancia",
+  "language": "Idioma",
+  "english": "Inglés",
+  "spanish": "Español",
+
+  "askForTranslatorTitle": "Pedir un intérprete",
+  "askForTranslatorSummary": "Puedes pedir ayuda con el idioma antes o durante una cita médica.\nCualquier centro de salud que reciba fondos federales debe tener servicios de traducción disponibles.",
+  "askForTranslatorDescription": "Usa esta lista para pedir un intérprete para tu cita.",
+  "askForTranslatorItemAskBeforeAppointment": "Pide un intérprete cuando programes la cita",
+  "askForTranslatorItemSayPreferredLanguage": "Dile a la clínica qué idioma prefieres",
+  "askForTranslatorItemConfirmFreeService": "Pregunta si el servicio de intérprete es gratis",
+  "askForTranslatorItemAskFrontDesk": "Pide un intérprete en la recepción cuando llegues",
+
+  "doctorVisitTitle": "Lista para visita médica",
+  "doctorVisitSummary": "Aprenda qué traer y preparar antes de ver a un doctor.",
+
+  "bringId": "Traiga su identificación",
+  "insuranceCard": "Traiga su tarjeta de seguro",
+  "writeSymptoms": "Escriba sus síntomas",
+  "medicationList": "Traiga su lista de medicamentos",
+
+  "prepareForAppointmentTitle": "Prepararse para una cita",
+  "prepareForAppointmentSummary": "Prepárate antes de tu visita para explicar tus necesidades claramente.",
+  "prepareForAppointmentDescription": "Usa esta lista antes de tu cita para organizar síntomas, preguntas, medicamentos y transporte.",
+  "prepareForAppointmentItemWriteSymptoms": "Escribe tus síntomas y cuándo empezaron",
+  "prepareForAppointmentItemWriteQuestions": "Escribe las preguntas que quieres hacer",
+  "prepareForAppointmentItemBringMedications": "Trae una lista de los medicamentos que tomas",
+  "prepareForAppointmentItemPlanTransportation": "Planea cómo llegar y regresar de la cita",
+
+  "callClinicTitle": "Llamar a una clínica",
+  "callClinicSummary": "Prepara lo que vas a decir antes de llamar a una clínica o consultorio médico.",
+  "callClinicDescription": "Usa esta lista antes de llamar a una clínica para preguntar sobre citas, costos, ubicación y próximos pasos.",
+  "callClinicItemWriteReason": "Escribe la razón por la que llamas",
+  "callClinicItemAskAvailableTimes": "Pregunta qué horarios de cita están disponibles",
+  "callClinicItemAskCost": "Pregunta sobre el costo o las opciones de pago",
+  "callClinicItemConfirmAddress": "Confirma la dirección de la clínica y la hora de llegada",
+
+  "understandInsuranceTitle": "Entender el seguro médico",
+  "understandInsuranceSummary": "Sabe qué preguntar sobre cobertura antes de programar atención médica.",
+  "understandInsuranceDescription": "Usa esta lista para hacer preguntas básicas sobre el seguro antes de una visita médica.",
+  "understandInsuranceItemFindCard": "Busca tu tarjeta de seguro o información de miembro",
+  "understandInsuranceItemCallMemberServices": "Llama al número de servicios para miembros en tu tarjeta",
+  "understandInsuranceItemAskInNetwork": "Pregunta si la clínica está dentro de la red",
+  "understandInsuranceItemAskCopay": "Pregunta cuál podría ser tu copago o costo de la visita",
+
+  "whatToBringTitle": "Qué llevar a una cita",
+  "whatToBringSummary": "Asegúrate de tener artículos importantes antes de una visita médica.",
+  "whatToBringDescription": "Usa esta lista para preparar los artículos que podrías necesitar para una cita médica.",
+  "whatToBringItemPhotoId": "Identificación con foto",
+  "whatToBringItemInsuranceCard": "Tarjeta de seguro o información de pago",
+  "whatToBringItemMedicationList": "Lista de medicamentos y alergias",
+  "whatToBringItemQuestions": "Preguntas o notas para el proveedor",
+
+  "urgentCareTitle": "Prepararse para atención urgente",
+"urgentCareSummary": "Sabe qué llevar y cuándo buscar ayuda de emergencia.",
+"urgentCareDescription": "Usa esta lista antes de ir a atención urgente. Si es una emergencia médica, llama al 911 o ve a la sala de emergencias más cercana.",
+"urgentCareItemCheckEmergency": "Revisa si los síntomas podrían necesitar atención de emergencia",
+"urgentCareItemBringId": "Trae una identificación con foto",
+"urgentCareItemBringInsurance": "Trae tu tarjeta de seguro si tienes una",
+"urgentCareItemWriteSymptoms": "Escribe tus síntomas, lesiones o preocupaciones si es posible",
+"urgentCareItemTransportation": "Si es una situación de vida o muerte, llama a una ambulancia. Si no, pedir ayuda a un amigo o usar una aplicación de transporte puede ser más barato"
+
+}
